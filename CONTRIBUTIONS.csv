@@ -1,0 +1,3 @@
+date_utc,session_or_artifact,student_id,role,contribution,claim_ids,evidence_path,reviewed_by
+2026-11-13,TD1,Harold,experiment_lead,"Completed the Core TD1 notebook (data schema, binary-flag invariants, duplicate-date negative test, three baselines, common metrics)",TS-01,02_labs/TD1_temporal_data_baselines/student_starter.ipynb,Jeffrey
+2026-12-10,TD1,Jeffrey,evidence_steward,"Redid TD1 on the Support route (forecast contract with origin/horizon/known-at-origin, failure analysis, bounded interpretation); merged both versions into the final notebook; fixed the dataset path in the TD1 README; verified a top-to-bottom rerun",TS-01,02_labs/TD1_temporal_data_baselines/student_starter.ipynb,Harold

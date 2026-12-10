@@ -77,7 +77,7 @@ no points and cannot repair invalid Core evidence.
 
 ## Assessed Core
 
-- Use only `_development.csv`; do not read or infer protected final targets.
+- Use only `daily_demand_development.csv`; do not read or infer protected final targets.
 - Assert 1,433 unique, strictly increasing daily dates with no gap before modelling.
 - Declare that `stockout_flag=1` marks censored recorded sales, not latent unconstrained demand.
 - Freeze the final 28 development days as one baseline comparison block; fit every baseline on earlier rows only.
